@@ -24,7 +24,7 @@ ps.set_field(12)            # Bring the magnet to 12 T. The switch heater will
                             # be turned off when the field is reached and the
                             # current is ramped back to 0 (i.e. persistent mode).
 
-print(self.field)           # Print the current field (whether in persistent or
+print(ps.field)           # Print the current field (whether in persistent or
                             # non-persistent mode)
 
 ps.set_field(0)             # Bring the magnet to 0 T. The persistent mode will be

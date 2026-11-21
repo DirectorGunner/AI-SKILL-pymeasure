@@ -1,3 +1,7 @@
-# release-history - 0.1.2 reference index
+# Version 0.1.2 – released 7/18/14
 
-- [Version 0.1.2 – released 7/18/14](overview.md) - Open when checking Version 0.1.2 – released 7/18/14.
+- Bug fixes to LakeShore 425
+
+- Adds new Procedure and Parameter classes for generic experiments
+
+- Added version number in package

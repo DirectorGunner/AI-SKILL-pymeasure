@@ -1,3 +1,7 @@
-# release-history - 0.1.4 reference index
+# Version 0.1.4 – released 8/2/14
 
-- [Version 0.1.4 – released 8/2/14](overview.md) - Open when checking Version 0.1.4 – released 8/2/14.
+- Integrates Results into display and file-writing behavior
+
+- Bug fixes for Listener classes
+
+- Bug fixes for SR830
