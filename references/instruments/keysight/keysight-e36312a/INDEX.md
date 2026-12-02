@@ -8,9 +8,9 @@
 - [pymeasure.instruments.keysight.KeysightE36312A.add_child](add-child.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.add_child.
 - [pymeasure.instruments.keysight.KeysightE36312A.ask](ask.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.ask.
 - [pymeasure.instruments.keysight.KeysightE36312A.binary_values](binary-values.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.binary_values.
-- [pymeasure.instruments.keysight.KeysightE36312A.ch_1](ch-1.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.ch_1.
-- [pymeasure.instruments.keysight.KeysightE36312A.ch_2](ch-2.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.ch_2.
-- [pymeasure.instruments.keysight.KeysightE36312A.ch_3](ch-3.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.ch_3.
+- [pymeasure.instruments.keysight.KeysightE36312A.ch_1](ch-one.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.ch_1.
+- [pymeasure.instruments.keysight.KeysightE36312A.ch_2](ch-two.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.ch_2.
+- [pymeasure.instruments.keysight.KeysightE36312A.ch_3](ch-three.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.ch_3.
 - [pymeasure.instruments.keysight.KeysightE36312A.check_errors](check-errors.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.check_errors.
 - [pymeasure.instruments.keysight.KeysightE36312A.check_get_errors](check-get-errors.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.check_get_errors.
 - [pymeasure.instruments.keysight.KeysightE36312A.check_set_errors](check-set-errors.md) - Open when checking pymeasure.instruments.keysight.KeysightE36312A.check_set_errors.

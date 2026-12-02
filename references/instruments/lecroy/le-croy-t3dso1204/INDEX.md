@@ -52,10 +52,10 @@
 - [pymeasure.instruments.lecroy.LeCroyT3DSO1204.autoscale](autoscale.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.autoscale.
 - [pymeasure.instruments.lecroy.LeCroyT3DSO1204.binary_values](binary-values.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.binary_values.
 - [pymeasure.instruments.lecroy.LeCroyT3DSO1204.center_trigger](center-trigger.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.center_trigger.
-- [pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_1](ch-1.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_1.
-- [pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_2](ch-2.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_2.
-- [pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_3](ch-3.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_3.
-- [pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_4](ch-4.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_4.
+- [pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_1](ch-one.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_1.
+- [pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_2](ch-two.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_2.
+- [pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_3](ch-three.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_3.
+- [pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_4](ch-four.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch_4.
 - [pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch](ch.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.ch.
 - [pymeasure.instruments.lecroy.LeCroyT3DSO1204.check_errors](check-errors.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.check_errors.
 - [pymeasure.instruments.lecroy.LeCroyT3DSO1204.check_get_errors](check-get-errors.md) - Open when checking pymeasure.instruments.lecroy.LeCroyT3DSO1204.check_get_errors.

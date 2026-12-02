@@ -12,10 +12,10 @@
 ## Methods and related types
 
 - [teledyne mauichannel](../teledyne-maui-teledyne-mauichannel/INDEX.md) - Open when using teledyne mauichannel within instruments / teledyne / teledyne-maui.
-- [pymeasure.instruments.teledyne.TeledyneMAUI.ch_1](ch-1.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.ch_1.
-- [pymeasure.instruments.teledyne.TeledyneMAUI.ch_2](ch-2.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.ch_2.
-- [pymeasure.instruments.teledyne.TeledyneMAUI.ch_3](ch-3.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.ch_3.
-- [pymeasure.instruments.teledyne.TeledyneMAUI.ch_4](ch-4.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.ch_4.
+- [pymeasure.instruments.teledyne.TeledyneMAUI.ch_1](ch-one.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.ch_1.
+- [pymeasure.instruments.teledyne.TeledyneMAUI.ch_2](ch-two.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.ch_2.
+- [pymeasure.instruments.teledyne.TeledyneMAUI.ch_3](ch-three.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.ch_3.
+- [pymeasure.instruments.teledyne.TeledyneMAUI.ch_4](ch-four.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.ch_4.
 - [pymeasure.instruments.teledyne.TeledyneMAUI.download_image](download-image.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.download_image.
 - [pymeasure.instruments.teledyne.TeledyneMAUI.force_trigger](force-trigger.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.force_trigger.
 - [pymeasure.instruments.teledyne.TeledyneMAUI.hardcopy_setup](hardcopy-setup.md) - Open when checking pymeasure.instruments.teledyne.TeledyneMAUI.hardcopy_setup.

@@ -21,9 +21,9 @@
 - [pymeasure.instruments.oxfordinstruments.ITC503.sweep_table](sweep-table.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.sweep_table.
 - [pymeasure.instruments.oxfordinstruments.ITC503.target_voltage_table](target-voltage-table.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.target_voltage_table.
 - [pymeasure.instruments.oxfordinstruments.ITC503.target_voltage](target-voltage.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.target_voltage.
-- [pymeasure.instruments.oxfordinstruments.ITC503.temperature_1](temperature-1.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.temperature_1.
-- [pymeasure.instruments.oxfordinstruments.ITC503.temperature_2](temperature-2.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.temperature_2.
-- [pymeasure.instruments.oxfordinstruments.ITC503.temperature_3](temperature-3.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.temperature_3.
+- [pymeasure.instruments.oxfordinstruments.ITC503.temperature_1](temperature-one.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.temperature_1.
+- [pymeasure.instruments.oxfordinstruments.ITC503.temperature_2](temperature-two.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.temperature_2.
+- [pymeasure.instruments.oxfordinstruments.ITC503.temperature_3](temperature-three.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.temperature_3.
 - [pymeasure.instruments.oxfordinstruments.ITC503.temperature_error](temperature-error.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.temperature_error.
 - [pymeasure.instruments.oxfordinstruments.ITC503.temperature_setpoint](temperature-setpoint.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.temperature_setpoint.
 - [pymeasure.instruments.oxfordinstruments.ITC503.valve_scaling](valve-scaling.md) - Open when checking pymeasure.instruments.oxfordinstruments.ITC503.valve_scaling.

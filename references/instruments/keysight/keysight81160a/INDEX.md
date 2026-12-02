@@ -19,8 +19,8 @@
 - [pymeasure.instruments.keysight.Keysight81160A.burst_ncycles](burst-ncycles.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.burst_ncycles.
 - [pymeasure.instruments.keysight.Keysight81160A.burst_period](burst-period.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.burst_period.
 - [pymeasure.instruments.keysight.Keysight81160A.burst_state](burst-state.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.burst_state.
-- [pymeasure.instruments.keysight.Keysight81160A.ch_1](ch-1.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.ch_1.
-- [pymeasure.instruments.keysight.Keysight81160A.ch_2](ch-2.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.ch_2.
+- [pymeasure.instruments.keysight.Keysight81160A.ch_1](ch-one.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.ch_1.
+- [pymeasure.instruments.keysight.Keysight81160A.ch_2](ch-two.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.ch_2.
 - [pymeasure.instruments.keysight.Keysight81160A.check_errors](check-errors.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.check_errors.
 - [pymeasure.instruments.keysight.Keysight81160A.check_get_errors](check-get-errors.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.check_get_errors.
 - [pymeasure.instruments.keysight.Keysight81160A.check_set_errors](check-set-errors.md) - Open when checking pymeasure.instruments.keysight.Keysight81160A.check_set_errors.

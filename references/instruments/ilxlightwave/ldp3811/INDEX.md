@@ -6,8 +6,8 @@
 
 ## Property contracts
 
-- [pymeasure.instruments.ilxlightwave.LDP3811.current_limit_200](current-limit-200.md) - Open when checking pymeasure.instruments.ilxlightwave.LDP3811.current_limit_200.
-- [pymeasure.instruments.ilxlightwave.LDP3811.current_limit_500](current-limit-500.md) - Open when checking pymeasure.instruments.ilxlightwave.LDP3811.current_limit_500.
+- [pymeasure.instruments.ilxlightwave.LDP3811.current_limit_200](current-limit-two-hundred.md) - Open when checking pymeasure.instruments.ilxlightwave.LDP3811.current_limit_200.
+- [pymeasure.instruments.ilxlightwave.LDP3811.current_limit_500](current-limit-five-hundred.md) - Open when checking pymeasure.instruments.ilxlightwave.LDP3811.current_limit_500.
 - [pymeasure.instruments.ilxlightwave.LDP3811.current_range_500_enabled](current-range-500-enabled.md) - Open when checking pymeasure.instruments.ilxlightwave.LDP3811.current_range_500_enabled.
 - [pymeasure.instruments.ilxlightwave.LDP3811.current](current.md) - Open when checking pymeasure.instruments.ilxlightwave.LDP3811.current.
 - [pymeasure.instruments.ilxlightwave.LDP3811.duty_cycle](duty-cycle.md) - Open when checking pymeasure.instruments.ilxlightwave.LDP3811.duty_cycle.

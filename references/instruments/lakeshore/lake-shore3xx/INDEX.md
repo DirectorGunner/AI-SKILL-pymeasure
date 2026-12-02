@@ -14,7 +14,7 @@
 - [pymeasure.instruments.lakeshore.LakeShore3xx.input_D3](input-d3.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.input_D3.
 - [pymeasure.instruments.lakeshore.LakeShore3xx.input_D4](input-d4.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.input_D4.
 - [pymeasure.instruments.lakeshore.LakeShore3xx.input_D5](input-d5.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.input_D5.
-- [pymeasure.instruments.lakeshore.LakeShore3xx.output_1](output-1.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.output_1.
-- [pymeasure.instruments.lakeshore.LakeShore3xx.output_2](output-2.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.output_2.
-- [pymeasure.instruments.lakeshore.LakeShore3xx.output_3](output-3.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.output_3.
-- [pymeasure.instruments.lakeshore.LakeShore3xx.output_4](output-4.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.output_4.
+- [pymeasure.instruments.lakeshore.LakeShore3xx.output_1](output-one.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.output_1.
+- [pymeasure.instruments.lakeshore.LakeShore3xx.output_2](output-two.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.output_2.
+- [pymeasure.instruments.lakeshore.LakeShore3xx.output_3](output-three.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.output_3.
+- [pymeasure.instruments.lakeshore.LakeShore3xx.output_4](output-four.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore3xx.output_4.

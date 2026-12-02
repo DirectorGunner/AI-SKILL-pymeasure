@@ -17,10 +17,10 @@
 ## Methods and related types
 
 - [rod4channel](../rod4-rod4channel/INDEX.md) - Open when using rod4channel within instruments / proterial / rod4.
-- [pymeasure.instruments.proterial.ROD4.ch_1](ch-1.md) - Open when checking pymeasure.instruments.proterial.ROD4.ch_1.
-- [pymeasure.instruments.proterial.ROD4.ch_2](ch-2.md) - Open when checking pymeasure.instruments.proterial.ROD4.ch_2.
-- [pymeasure.instruments.proterial.ROD4.ch_3](ch-3.md) - Open when checking pymeasure.instruments.proterial.ROD4.ch_3.
-- [pymeasure.instruments.proterial.ROD4.ch_4](ch-4.md) - Open when checking pymeasure.instruments.proterial.ROD4.ch_4.
+- [pymeasure.instruments.proterial.ROD4.ch_1](ch-one.md) - Open when checking pymeasure.instruments.proterial.ROD4.ch_1.
+- [pymeasure.instruments.proterial.ROD4.ch_2](ch-two.md) - Open when checking pymeasure.instruments.proterial.ROD4.ch_2.
+- [pymeasure.instruments.proterial.ROD4.ch_3](ch-three.md) - Open when checking pymeasure.instruments.proterial.ROD4.ch_3.
+- [pymeasure.instruments.proterial.ROD4.ch_4](ch-four.md) - Open when checking pymeasure.instruments.proterial.ROD4.ch_4.
 - [pymeasure.instruments.proterial.ROD4.check_errors](check-errors.md) - Open when checking pymeasure.instruments.proterial.ROD4.check_errors.
 - [pymeasure.instruments.proterial.ROD4.check_get_errors](check-get-errors.md) - Open when checking pymeasure.instruments.proterial.ROD4.check_get_errors.
 - [pymeasure.instruments.proterial.ROD4.check_set_errors](check-set-errors.md) - Open when checking pymeasure.instruments.proterial.ROD4.check_set_errors.

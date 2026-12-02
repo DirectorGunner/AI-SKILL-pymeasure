@@ -2,8 +2,8 @@
 
 - [signal channel](../teledyne-t3afg-signal-channel/INDEX.md) - Open when using signal channel within instruments / teledyne / teledyne-t3afg.
 - [pymeasure.instruments.teledyne.TeledyneT3AFG](overview.md) - Open when checking pymeasure.instruments.teledyne.TeledyneT3AFG.
-- [pymeasure.instruments.teledyne.TeledyneT3AFG.ch_1](ch-1.md) - Open when checking pymeasure.instruments.teledyne.TeledyneT3AFG.ch_1.
-- [pymeasure.instruments.teledyne.TeledyneT3AFG.ch_2](ch-2.md) - Open when checking pymeasure.instruments.teledyne.TeledyneT3AFG.ch_2.
+- [pymeasure.instruments.teledyne.TeledyneT3AFG.ch_1](ch-one.md) - Open when checking pymeasure.instruments.teledyne.TeledyneT3AFG.ch_1.
+- [pymeasure.instruments.teledyne.TeledyneT3AFG.ch_2](ch-two.md) - Open when checking pymeasure.instruments.teledyne.TeledyneT3AFG.ch_2.
 - [pymeasure.instruments.teledyne.TeledyneT3AFG.check_errors](check-errors.md) - Open when checking pymeasure.instruments.teledyne.TeledyneT3AFG.check_errors.
 - [pymeasure.instruments.teledyne.TeledyneT3AFG.check_get_errors](check-get-errors.md) - Open when checking pymeasure.instruments.teledyne.TeledyneT3AFG.check_get_errors.
 - [pymeasure.instruments.teledyne.TeledyneT3AFG.check_set_errors](check-set-errors.md) - Open when checking pymeasure.instruments.teledyne.TeledyneT3AFG.check_set_errors.

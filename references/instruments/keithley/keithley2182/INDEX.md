@@ -37,8 +37,8 @@
 
 - [keithley2182channel](../keithley2182-keithley2182channel/INDEX.md) - Open when using keithley2182channel within instruments / keithley / keithley2182.
 - [pymeasure.instruments.keithley.Keithley2182.auto_line_frequency](auto-line-frequency.md) - Open when checking pymeasure.instruments.keithley.Keithley2182.auto_line_frequency.
-- [pymeasure.instruments.keithley.Keithley2182.ch_1](ch-1.md) - Open when checking pymeasure.instruments.keithley.Keithley2182.ch_1.
-- [pymeasure.instruments.keithley.Keithley2182.ch_2](ch-2.md) - Open when checking pymeasure.instruments.keithley.Keithley2182.ch_2.
+- [pymeasure.instruments.keithley.Keithley2182.ch_1](ch-one.md) - Open when checking pymeasure.instruments.keithley.Keithley2182.ch_1.
+- [pymeasure.instruments.keithley.Keithley2182.ch_2](ch-two.md) - Open when checking pymeasure.instruments.keithley.Keithley2182.ch_2.
 - [pymeasure.instruments.keithley.Keithley2182.check_errors](check-errors.md) - Open when checking pymeasure.instruments.keithley.Keithley2182.check_errors.
 - [pymeasure.instruments.keithley.Keithley2182.check_get_errors](check-get-errors.md) - Open when checking pymeasure.instruments.keithley.Keithley2182.check_get_errors.
 - [pymeasure.instruments.keithley.Keithley2182.check_set_errors](check-set-errors.md) - Open when checking pymeasure.instruments.keithley.Keithley2182.check_set_errors.

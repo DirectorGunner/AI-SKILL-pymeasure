@@ -2,8 +2,8 @@
 
 - [pymeasure.instruments.siglenttechnologies.SDS1072CML](overview.md) - Open when checking pymeasure.instruments.siglenttechnologies.SDS1072CML.
 - [pymeasure.instruments.siglenttechnologies.SDS1072CML.arm](arm.md) - Open when checking pymeasure.instruments.siglenttechnologies.SDS1072CML.arm.
-- [pymeasure.instruments.siglenttechnologies.SDS1072CML.channel_1](channel-1.md) - Open when checking pymeasure.instruments.siglenttechnologies.SDS1072CML.channel_1.
-- [pymeasure.instruments.siglenttechnologies.SDS1072CML.channel_2](channel-2.md) - Open when checking pymeasure.instruments.siglenttechnologies.SDS1072CML.channel_2.
+- [pymeasure.instruments.siglenttechnologies.SDS1072CML.channel_1](channel-one.md) - Open when checking pymeasure.instruments.siglenttechnologies.SDS1072CML.channel_1.
+- [pymeasure.instruments.siglenttechnologies.SDS1072CML.channel_2](channel-two.md) - Open when checking pymeasure.instruments.siglenttechnologies.SDS1072CML.channel_2.
 - [pymeasure.instruments.siglenttechnologies.SDS1072CML.internal_state](internal-state.md) - Open when checking pymeasure.instruments.siglenttechnologies.SDS1072CML.internal_state.
 - [pymeasure.instruments.siglenttechnologies.SDS1072CML.is_ready](is-ready.md) - Open when checking pymeasure.instruments.siglenttechnologies.SDS1072CML.is_ready.
 - [pymeasure.instruments.siglenttechnologies.SDS1072CML.status](status.md) - Open when checking pymeasure.instruments.siglenttechnologies.SDS1072CML.status.

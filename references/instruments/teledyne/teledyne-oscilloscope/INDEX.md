@@ -25,10 +25,10 @@
 - [teledyne oscilloscope channel](../teledyne-oscilloscope-teledyne-oscilloscope-channel/INDEX.md) - Open when using teledyne oscilloscope channel within instruments / teledyne / teledyne-oscilloscope.
 - [pymeasure.instruments.teledyne.TeledyneOscilloscope.autoscale](autoscale.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.autoscale.
 - [pymeasure.instruments.teledyne.TeledyneOscilloscope.center_trigger](center-trigger.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.center_trigger.
-- [pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_1](ch-1.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_1.
-- [pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_2](ch-2.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_2.
-- [pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_3](ch-3.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_3.
-- [pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_4](ch-4.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_4.
+- [pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_1](ch-one.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_1.
+- [pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_2](ch-two.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_2.
+- [pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_3](ch-three.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_3.
+- [pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_4](ch-four.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.ch_4.
 - [pymeasure.instruments.teledyne.TeledyneOscilloscope.ch](ch.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.ch.
 - [pymeasure.instruments.teledyne.TeledyneOscilloscope.default_setup](default-setup.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.default_setup.
 - [pymeasure.instruments.teledyne.TeledyneOscilloscope.display_parameter](display-parameter.md) - Open when checking pymeasure.instruments.teledyne.TeledyneOscilloscope.display_parameter.

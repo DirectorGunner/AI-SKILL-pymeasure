@@ -4,10 +4,10 @@
 - [vnatrace](../agilent-e5062a-vnatrace/INDEX.md) - Open when using vnatrace within instruments / agilent / agilent-e5062a.
 - [pymeasure.instruments.agilent.AgilentE5062A](overview.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.
 - [pymeasure.instruments.agilent.AgilentE5062A.abort](abort.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.abort.
-- [pymeasure.instruments.agilent.AgilentE5062A.ch_1](ch-1.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.ch_1.
-- [pymeasure.instruments.agilent.AgilentE5062A.ch_2](ch-2.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.ch_2.
-- [pymeasure.instruments.agilent.AgilentE5062A.ch_3](ch-3.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.ch_3.
-- [pymeasure.instruments.agilent.AgilentE5062A.ch_4](ch-4.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.ch_4.
+- [pymeasure.instruments.agilent.AgilentE5062A.ch_1](ch-one.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.ch_1.
+- [pymeasure.instruments.agilent.AgilentE5062A.ch_2](ch-two.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.ch_2.
+- [pymeasure.instruments.agilent.AgilentE5062A.ch_3](ch-three.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.ch_3.
+- [pymeasure.instruments.agilent.AgilentE5062A.ch_4](ch-four.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.ch_4.
 - [pymeasure.instruments.agilent.AgilentE5062A.display_layout](display-layout.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.display_layout.
 - [pymeasure.instruments.agilent.AgilentE5062A.output_enabled](output-enabled.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.output_enabled.
 - [pymeasure.instruments.agilent.AgilentE5062A.pop_err](pop-err.md) - Open when checking pymeasure.instruments.agilent.AgilentE5062A.pop_err.

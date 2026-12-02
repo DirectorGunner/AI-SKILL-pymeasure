@@ -20,10 +20,7 @@ metadata:
 - [Contributing to PyMeasure](references/development/INDEX.md) - Open when testing or contributing changes to the PyMeasure package.
 - [Release history](references/release-history/INDEX.md) - Open when checking version-specific changes and migration requirements.
 - [Related projects](references/about/INDEX.md) - Open when checking laboratory automation projects related to PyMeasure.
-
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
+- [Reference index](references/INDEX.md) - Open when choosing among PyMeasure's reference areas.
 
 # Context For Open Source
 

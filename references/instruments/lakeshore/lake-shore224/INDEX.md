@@ -1,7 +1,7 @@
 # instruments - lakeshore - lake-shore224 reference index
 
 - [pymeasure.instruments.lakeshore.LakeShore224](overview.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore224.
-- [pymeasure.instruments.lakeshore.LakeShore224.input_0](input-0.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore224.input_0.
+- [pymeasure.instruments.lakeshore.LakeShore224.input_0](input-zero.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore224.input_0.
 - [pymeasure.instruments.lakeshore.LakeShore224.input_A](input-a.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore224.input_A.
 - [pymeasure.instruments.lakeshore.LakeShore224.input_B](input-b.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore224.input_B.
 - [pymeasure.instruments.lakeshore.LakeShore224.input_C1](input-c1.md) - Open when checking pymeasure.instruments.lakeshore.LakeShore224.input_C1.

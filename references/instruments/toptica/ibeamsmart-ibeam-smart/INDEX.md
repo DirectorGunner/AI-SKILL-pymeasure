@@ -1,11 +1,11 @@
 # instruments - toptica - ibeamsmart - ibeam-smart reference index
 
 - [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart](overview.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.
-- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_1](ch-1.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_1.
-- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_2](ch-2.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_2.
-- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_3](ch-3.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_3.
-- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_4](ch-4.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_4.
-- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_5](ch-5.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_5.
+- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_1](ch-one.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_1.
+- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_2](ch-two.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_2.
+- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_3](ch-three.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_3.
+- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_4](ch-four.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_4.
+- [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_5](ch-five.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.ch_5.
 - [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.check_set_errors](check-set-errors.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.check_set_errors.
 - [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.current](current.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.current.
 - [pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.disable](disable.md) - Open when checking pymeasure.instruments.toptica.ibeamsmart.IBeamSmart.disable.

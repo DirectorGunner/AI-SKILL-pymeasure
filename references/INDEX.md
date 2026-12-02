@@ -14,4 +14,3 @@
 - [Contributing to PyMeasure](development/INDEX.md) - Open when testing or contributing changes to the PyMeasure package.
 - [Release history](release-history/INDEX.md) - Open when checking version-specific changes and migration requirements.
 - [Related projects](about/INDEX.md) - Open when checking laboratory automation projects related to PyMeasure.
-- [Reference Language Selection](languages.md) - Open when you need a language version of this skill's references other than English.

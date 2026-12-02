@@ -13,8 +13,8 @@
 - [pymeasure.instruments.agilent.Agilent33500.burst_ncycles](burst-ncycles.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.burst_ncycles.
 - [pymeasure.instruments.agilent.Agilent33500.burst_period](burst-period.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.burst_period.
 - [pymeasure.instruments.agilent.Agilent33500.burst_state](burst-state.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.burst_state.
-- [pymeasure.instruments.agilent.Agilent33500.ch_1](ch-1.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.ch_1.
-- [pymeasure.instruments.agilent.Agilent33500.ch_2](ch-2.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.ch_2.
+- [pymeasure.instruments.agilent.Agilent33500.ch_1](ch-one.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.ch_1.
+- [pymeasure.instruments.agilent.Agilent33500.ch_2](ch-two.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.ch_2.
 - [pymeasure.instruments.agilent.Agilent33500.clear_display](clear-display.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.clear_display.
 - [pymeasure.instruments.agilent.Agilent33500.data_arb](data-arb.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.data_arb.
 - [pymeasure.instruments.agilent.Agilent33500.data_volatile_clear](data-volatile-clear.md) - Open when checking pymeasure.instruments.agilent.Agilent33500.data_volatile_clear.

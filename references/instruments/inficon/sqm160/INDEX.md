@@ -13,10 +13,10 @@
 - [pymeasure.instruments.inficon.sqm160.SQM160.reset_system_parameters](reset-system-parameters.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.reset_system_parameters.
 - [pymeasure.instruments.inficon.sqm160.SQM160.reset_thickness_rate](reset-thickness-rate.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.reset_thickness_rate.
 - [pymeasure.instruments.inficon.sqm160.SQM160.reset_time](reset-time.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.reset_time.
-- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_1](sensor-1.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_1.
-- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_2](sensor-2.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_2.
-- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_3](sensor-3.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_3.
-- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_4](sensor-4.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_4.
-- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_5](sensor-5.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_5.
-- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_6](sensor-6.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_6.
+- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_1](sensor-one.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_1.
+- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_2](sensor-two.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_2.
+- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_3](sensor-three.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_3.
+- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_4](sensor-four.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_4.
+- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_5](sensor-five.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_5.
+- [pymeasure.instruments.inficon.sqm160.SQM160.sensor_6](sensor-six.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.sensor_6.
 - [pymeasure.instruments.inficon.sqm160.SQM160.write](write.md) - Open when checking pymeasure.instruments.inficon.sqm160.SQM160.write.

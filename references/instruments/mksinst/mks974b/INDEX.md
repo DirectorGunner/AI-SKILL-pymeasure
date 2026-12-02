@@ -14,9 +14,9 @@
 - [pymeasure.instruments.mksinst.mks974b.MKS974B.piezo_pressure](piezo-pressure.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.piezo_pressure.
 - [pymeasure.instruments.mksinst.mks974b.MKS974B.pirani_pressure](pirani-pressure.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.pirani_pressure.
 - [pymeasure.instruments.mksinst.mks974b.MKS974B.pressure](pressure.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.pressure.
-- [pymeasure.instruments.mksinst.mks974b.MKS974B.relay_1](relay-1.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.relay_1.
-- [pymeasure.instruments.mksinst.mks974b.MKS974B.relay_2](relay-2.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.relay_2.
-- [pymeasure.instruments.mksinst.mks974b.MKS974B.relay_3](relay-3.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.relay_3.
+- [pymeasure.instruments.mksinst.mks974b.MKS974B.relay_1](relay-one.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.relay_1.
+- [pymeasure.instruments.mksinst.mks974b.MKS974B.relay_2](relay-two.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.relay_2.
+- [pymeasure.instruments.mksinst.mks974b.MKS974B.relay_3](relay-three.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.relay_3.
 - [pymeasure.instruments.mksinst.mks974b.MKS974B.serial_number](serial-number.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.serial_number.
 - [pymeasure.instruments.mksinst.mks974b.MKS974B.status](status.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.status.
 - [pymeasure.instruments.mksinst.mks974b.MKS974B.switch_enabled](switch-enabled.md) - Open when checking pymeasure.instruments.mksinst.mks974b.MKS974B.switch_enabled.

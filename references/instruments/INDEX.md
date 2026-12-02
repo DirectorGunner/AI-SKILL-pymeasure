@@ -33,7 +33,7 @@
 - [hp](hp/INDEX.md) - Open when using hp within instruments.
 - [ilxlightwave](ilxlightwave/INDEX.md) - Open when using ilxlightwave within instruments.
 - [inficon](inficon/INDEX.md) - Open when using inficon within instruments.
-- [instrument](instrument/INDEX.md) - Open when using instrument within instruments.
+- [instrument](base-instrument/INDEX.md) - Open when using instrument within instruments.
 - [ipgphotonics](ipgphotonics/INDEX.md) - Open when using ipgphotonics within instruments.
 - [keithley](keithley/INDEX.md) - Open when using keithley within instruments.
 - [kepco](kepco/INDEX.md) - Open when using kepco within instruments.
